@@ -16,7 +16,7 @@ public class LoggingAspect {
 
     private Logger logger = LoggerFactory.getLogger(getClass());
     //Pointcut - when?
-    @Before("com.harsgaur.learn_spring_aop.aopexample.aspects.CommonPointcutConfig.businessAndDataPackageConfig()")
+    @Before("com.harsgaur.learn_spring_aop.aopexample.aspects.CommonPointcutConfig.allPackageConfigUsingBean()")
     public void logMethodCallBeforeExecution(JoinPoint joinPoint){
         logger.info("Before Aspect - {} is called with arguments - {}", joinPoint, joinPoint.getArgs());
     }
