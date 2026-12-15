@@ -23,4 +23,9 @@ public class CommonPointcutConfig {
     public void allPackageConfigUsingBean(){
 
     }
+
+    @Pointcut("@annotation(com.harsgaur.learn_spring_aop.aopexample.annotations.TrackTime)")
+        public void trackTimeAnnotation(){
+
+    }
 }
